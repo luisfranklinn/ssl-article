@@ -1,0 +1,9 @@
+venv/
+data/
+models/
+results/
+__pycache__/
+*.pyc
+*.pth
+*.tar.gz
+.DS_Store
